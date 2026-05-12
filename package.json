@@ -1,0 +1,11 @@
+{
+  "name": "medtrack",
+  "version": "1.0.0",
+  "description": "Community Medicine Availability and Smart Tracking System",
+  "scripts": {
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm start",
+    "install:all": "cd server && npm install && cd ../client && npm install",
+    "build": "cd client && npm run build"
+  }
+}
